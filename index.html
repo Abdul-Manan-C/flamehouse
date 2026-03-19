@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlameHouse — Where Every Bite Hits Different</title>
+  <meta name="description" content="FlameHouse — Bold flavors, fire-grilled perfection. Dine in or reserve your table tonight." />
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- STYLES -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav">
+  <a href="#" class="nav-logo">Flame<span>House</span></a>
+  <ul class="nav-links">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#visit">Visit</a></li>
+  </ul>
+  <a href="#reserve" class="btn btn-primary" style="display:none;" id="nav-cta">Reserve</a>
+  <button class="nav-toggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- mobile menu -->
+<div class="mobile-menu">
+  <a href="#menu">Menu</a>
+  <a href="#experience">Experience</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#visit">Visit</a>
+  <a href="#reserve" class="btn btn-primary" style="margin-top:1rem;">Reserve a Table</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-bg">
+    <img
+      src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1400&q=80"
+      alt="FlameHouse restaurant ambience"
+      loading="eager"
+    />
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="badge fade-up">
+      <span class="badge-dot"></span>
+      Now Seating · Open Until 11PM
+    </div>
+
+    <h1 class="display display-xl fade-up fade-up-delay-1">
+      Where Every<br /><span class="accent">Bite Hits</span><br />Different.
+    </h1>
+
+    <p class="body-lg fade-up fade-up-delay-2" style="margin-top:1.25rem; max-width:480px;">
+      Fire-grilled perfection, bold spices, and a dining experience that stays with you long after the last bite.
+    </p>
+
+    <div class="btn-group fade-up fade-up-delay-3" style="margin-top:2rem;">
+      <a href="#menu" class="btn btn-primary">Explore Menu →</a>
+      <a href="#reserve" class="btn btn-outline">Reserve a Table</a>
+    </div>
+
+    <div class="stats-row fade-up fade-up-delay-4">
+      <div class="stat-item">
+        <div class="stat-number"><span data-count="12" data-suffix="+">0+</span></div>
+        <div class="stat-label">Years of Fire</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span data-count="48" data-suffix="K+">0K+</span></div>
+        <div class="stat-label">Happy Guests</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span data-count="60" data-suffix="+">0+</span></div>
+        <div class="stat-label">Menu Items</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TICKER ===== -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <span class="ticker-item">Fire Grilled</span>
+    <span class="ticker-item">Bold Flavors</span>
+    <span class="ticker-item">Fresh Daily</span>
+    <span class="ticker-item">Open 7 Days</span>
+    <span class="ticker-item">Reserve Tonight</span>
+    <span class="ticker-item">Award Winning</span>
+  </div>
+</div>
+
+<!-- ===== DARK STRIP ===== -->
+<div class="dark-strip">
+  <div class="strip-item"><span class="icon">🔥</span> Fire-Grilled Daily</div>
+  <div class="strip-item"><span class="icon">🌿</span> Farm-Fresh Ingredients</div>
+  <div class="strip-item"><span class="icon">⭐</span> 4.9 / 5 Rating</div>
+  <div class="strip-item"><span class="icon">📍</span> Downtown Location</div>
+  <div class="strip-item"><span class="icon">🍷</span> Full Bar Available</div>
+</div>
+
+<!-- ===== MENU ===== -->
+<section class="section section-dark" id="menu">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section-label">Our Menu</span>
+      <h2 class="display display-lg">Built for <span class="accent">Bold</span> Appetites.</h2>
+      <div class="divider"></div>
+      <p class="body-lg" style="max-width:520px; margin-bottom:2rem;">
+        Every dish crafted from scratch. Every flavor intentional. Every bite, unforgettable.
+      </p>
+    </div>
+
+    <div class="menu-filter fade-up fade-up-delay-1">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="grill">Grill</button>
+      <button class="filter-btn" data-filter="starters">Starters</button>
+      <button class="filter-btn" data-filter="sides">Sides</button>
+      <button class="filter-btn" data-filter="drinks">Drinks</button>
+    </div>
+
+    <div class="menu-grid">
+      <!-- GRILL -->
+      <div class="menu-card fade-up" data-cat="grill">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Flame Ribeye" loading="lazy" />
+        <div class="menu-card-body">
+          <div class="menu-card-cat">Grill</div>
+          <div class="menu-card-name">Flame Ribeye</div>
+          <div class="menu-card-desc">12oz prime cut, house rub, chimichurri butter, smoked salt crust.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">$38</div>
+            <div class="menu-card-tag">Chef's Pick</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-up fade-up-delay-1" data-cat="grill">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1558030006-450675393462?w=600&q=80" alt="Smokehouse Brisket" loading="lazy" />
+        <div class="menu-card-body">
+          <div class="menu-card-cat">Grill</div>
+          <div class="menu-card-name">Smokehouse Brisket</div>
+          <div class="menu-card-desc">14-hour low & slow, house BBQ glaze, pickled red onions.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">$32</div>
+            <div class="menu-card-tag">Bestseller</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-up fade-up-delay-2" data-cat="grill">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=600&q=80" alt="Spiced Half Chicken" loading="lazy" />
+        <div class="menu-card-body">
+          <div class="menu-card-cat">Grill</div>
+          <div class="menu-card-name">Spiced Half Chicken</div>
+          <div class="menu-card-desc">Harissa marinated, charcoal grilled, served with roasted garlic aioli.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">$22</div>
+            <div class="menu-card-tag">Spicy 🌶</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STARTERS -->
+      <div class="menu-card fade-up" data-cat="starters">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1626200926749-ccfb3b99f1e6?w=600&q=80" alt="Charred Corn Dip" loading="lazy" />
+        <div class="menu-card-body">
+          <div class="menu-card-cat">Starter</div>
+          <div class="menu-card-name">Charred Corn Dip</div>
+          <div class="menu-card-desc">Fire-roasted corn, cream cheese, jalapeño, served with grilled flatbread.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">$12</div>
+            <div class="menu-card-tag">Veg</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-up fade-up-delay-1" data-cat="starters">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=600&q=80" alt="Smoked Wings" loading="lazy" />
+        <div class="menu-card-body">
+          <div class="menu-card-cat">Starter</div>
+          <div class="menu-card-name">Smoked Wings</div>
+          <div class="menu-card-desc">6 wings, 3 sauce choices — honey sriracha, dry rub, or classic buffalo.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">$14</div>
+            <div class="menu-card-tag">Fan Fav</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDES -->
+      <div class="menu-card fade-up" data-cat="sides">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1518013431117-eb1465fa5752?w=600&q=80" alt="Truffle Fries" loading="lazy" />
+        <div class="menu-card-body">
+          <div class="menu-card-cat">Side</div>
+          <div class="menu-card-name">Truffle Fries</div>
+          <div class="menu-card-desc">Hand-cut, truffle oil, parmesan dust, fresh herbs, house dip.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">$9</div>
+            <div class="menu-card-tag">Popular</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section class="section" id="experience">
+  <div class="container">
+    <div class="exp-split">
+      <div class="exp-img-wrap fade-up">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="FlameHouse interior" loading="lazy" />
+        <div class="exp-img-badge">
+          <div class="num">4.9</div>
+          <div class="lbl">★ Google Rating</div>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-1">
+        <span class="section-label">The Experience</span>
+        <h2 class="display display-lg">More Than <span class="accent">Just Food.</span></h2>
+        <div class="divider"></div>
+        <p class="body-lg" style="margin-bottom:2rem;">
+          From the moment you walk in, FlameHouse is an experience. The open fire kitchen, the scent of smoke and spice, the energy — it's all part of the meal.
+        </p>
+        <div class="grid-2" style="gap:1rem; margin-bottom:2rem;">
+          <div class="card">
+            <div class="card-icon">🔥</div>
+            <div class="card-title">Open Kitchen</div>
+            <div class="card-text">Watch your meal come alive on the open flame grill — theater and flavor in one.</div>
+          </div>
+          <div class="card">
+            <div class="card-icon">🍷</div>
+            <div class="card-title">Full Bar</div>
+            <div class="card-text">Craft cocktails, curated wines, and local draft beers to pair perfectly.</div>
+          </div>
+          <div class="card">
+            <div class="card-icon">🎶</div>
+            <div class="card-title">Live Music</div>
+            <div class="card-text">Friday & Saturday nights — live acoustic sets from local artists.</div>
+          </div>
+          <div class="card">
+            <div class="card-icon">🎂</div>
+            <div class="card-title">Private Events</div>
+            <div class="card-text">Birthday dinners, corporate events, or intimate celebrations — we handle it all.</div>
+          </div>
+        </div>
+        <a href="#reserve" class="btn btn-primary">Reserve Your Table →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESERVATION STRIP ===== -->
+<div class="reservation-strip" id="reserve">
+  <h2>Ready to Dine?<br />Book Your Table Now.</h2>
+  <p>Walk-ins welcome — but reservations get priority seating and our chef's surprise appetizer.</p>
+  <div class="btn-group" style="justify-content:center;">
+    <a href="tel:+15551234567" class="btn btn-primary">📞 Call to Reserve</a>
+    <a href="mailto:hello@flamehouse.com" class="btn btn-outline">Email Us</a>
+  </div>
+</div>
+
+<!-- ===== REVIEWS ===== -->
+<section class="section section-dark" id="reviews">
+  <div class="container">
+    <div class="fade-up" style="margin-bottom:2.5rem;">
+      <span class="section-label">Reviews</span>
+      <h2 class="display display-lg">Guests <span class="accent">Love</span> It.</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="grid-3">
+      <div class="testimonial-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"The ribeye was the best steak I've had in this city. The charred exterior and the way they season — it's just unreal. Coming back every weekend."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">J</div>
+          <div>
+            <div class="author-name">James K.</div>
+            <div class="author-sub">Food Blogger, NYC</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-up fade-up-delay-1">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Brought a client here for dinner — she was blown away. The ambience, the open kitchen, the smoked wings as starter. Absolute 10/10 experience."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">S</div>
+          <div>
+            <div class="author-name">Sara M.</div>
+            <div class="author-sub">Marketing Director</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-up fade-up-delay-2">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Used them for our company dinner. Private setup, personalized menu, live music on the night — the whole team is still talking about it months later."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">R</div>
+          <div>
+            <div class="author-name">Ravi T.</div>
+            <div class="author-sub">CEO, TechFlow Inc.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VISIT ===== -->
+<section class="section" id="visit">
+  <div class="container">
+    <div class="exp-split">
+      <div class="fade-up">
+        <span class="section-label">Visit Us</span>
+        <h2 class="display display-lg">Find <span class="accent">FlameHouse.</span></h2>
+        <div class="divider"></div>
+        <p class="body-lg" style="margin-bottom:2rem;">We're in the heart of downtown — easy to find, impossible to forget.</p>
+
+        <div class="card" style="margin-bottom:1rem;">
+          <div class="card-icon">📍</div>
+          <div class="card-title">Address</div>
+          <div class="card-text">42 Ember Street, Downtown District<br />New York, NY 10001</div>
+        </div>
+
+        <div class="card" style="margin-bottom:1rem;">
+          <div class="card-icon">📞</div>
+          <div class="card-title">Contact</div>
+          <div class="card-text">+1 (555) 123-4567<br />hello@flamehouse.com</div>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🕐</div>
+          <div class="card-title">Hours</div>
+          <div class="card-text">
+            <table class="hours-table">
+              <tr><td>Monday – Thursday</td><td>12PM – 10PM</td></tr>
+              <tr><td>Friday</td><td>12PM – 11PM</td></tr>
+              <tr class="today"><td>Saturday ← Today</td><td>11AM – 11PM</td></tr>
+              <tr><td>Sunday</td><td>11AM – 9PM</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-img-wrap fade-up fade-up-delay-1" style="border-radius:var(--radius); overflow:hidden; height:500px;">
+        <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=800&q=80" alt="Restaurant exterior" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">Flame<span>House</span></div>
+        <p>Bold flavors, fire-grilled perfection. Dine with us and taste the difference that passion makes.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#reserve">Reservations</a></li>
+          <li><a href="#experience">Private Events</a></li>
+          <li><a href="#experience">Live Music</a></li>
+          <li><a href="#menu">Catering</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+          <li><a href="mailto:hello@flamehouse.com">hello@flamehouse.com</a></li>
+          <li><a href="#visit">42 Ember Street, NYC</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 FlameHouse. All rights reserved.</p>
+      <p style="color:var(--text-muted);">Template by <a href="https://abdulmannan.galaxydev.pk" style="color:var(--accent);">Abdul Manan</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- NAV CTA show on scroll -->
+<script>
+  window.addEventListener('scroll', () => {
+    document.getElementById('nav-cta').style.display = window.scrollY > 300 ? 'flex' : 'none';
+  });
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
